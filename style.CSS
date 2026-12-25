@@ -1,0 +1,30 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-shadow: border-box;
+}
+.main_section {
+    background-color: rgb(230, 167, 230);
+    margin-top: 200px;
+    margin-bottom: 150px;
+    margin-left: 400px;
+    margin-right: 400px;
+    text-align: center;
+}
+.hero_line {
+    padding-top: 19px;
+    font-size: larger;
+}
+.subtitle {
+    color: rgb(105, 93, 93);
+}
+#quote_button {
+    padding: 10px;
+    background-color: blue;
+    width: 70%;
+    border-radius: 15px;
+    border: none;
+
+
+
+}
