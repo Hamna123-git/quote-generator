@@ -3,27 +3,40 @@
     margin: 0;
     box-shadow: border-box;
 }
+
 .main_section {
-    background-color: rgb(230, 167, 230);
-    margin-top: 200px;
-    margin-bottom: 150px;
-    margin-left: 400px;
-    margin-right: 400px;
+    background-color:rgb(202, 143, 202);
+    margin: 170px auto;
+    width: 50%;
     text-align: center;
 }
+
 .hero_line {
     padding-top: 19px;
     font-size: larger;
 }
+
 .subtitle {
     color: rgb(105, 93, 93);
 }
+
+.display_quotes{
+    background-color:rgb(236, 186, 236);
+    margin:20px;
+    padding: 20px;
+    display: block;
+    border-radius:17px;
+
+
+}
+
 #quote_button {
     padding: 10px;
     background-color: blue;
-    width: 70%;
-    border-radius: 15px;
+    width: 50%;
     border: none;
+    margin-bottom: 5px;
+    border-radius: 15px;
 
 
 

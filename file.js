@@ -20,7 +20,7 @@ let quotes = [
     {
         Text:"Stay positive and work hard.",
         author:"Ralph Waldo Emerson"
-    }
+    },
     {
     text: "Success is the sum of small efforts repeated day in and day out.",
     author: "Robert Collier"
